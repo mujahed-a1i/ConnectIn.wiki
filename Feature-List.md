@@ -9,7 +9,7 @@
 
 4. **Connections - CRUD (2 days)**
    - Allow signed-in users to send connection requests.
-   - Enable users to connect with colleagues and professionals to expand their professional network.
+   - Provide users with the ability to connect with colleagues and professionals.
 
 5. **Posts - CRUD (2 days)**
    - Allow signed-in users to create, read, update, and delete career updates and articles.
