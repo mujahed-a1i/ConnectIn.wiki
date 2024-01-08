@@ -12,11 +12,11 @@
    - Enable users to connect with colleagues and professionals to expand their professional network.
 
 5. **Posts - CRUD (2 days)**
-   - Allow signed-in users to create, read, update, and delete professional updates and articles.
+   - Allow signed-in users to create, read, update, and delete career updates and articles.
 
 6. **Likes (2 days)**
    - Implement a liking system where signed-in users can express appreciation for posts.
-   - Display the like count for each post.
+   - Each post will display a like count.
 
 7. **Production Readme (0.5 days)**
    - Create a comprehensive readme document for the production version of the application.
