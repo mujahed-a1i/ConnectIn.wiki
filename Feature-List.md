@@ -14,9 +14,12 @@
 5. **Posts - CRUD (2 days)**
    - Allow signed-in users to create, read, update, and delete career updates and articles.
 
-6. **Likes (2 days)**
+6. **Comments (2 days)**
+   - Implement a commenting system that allows users to add comments on posts.
+   - Users should be able to reply to specific comments.
+
+7. **Likes (2 days)**
    - Implement a liking system where signed-in users can express appreciation for posts.
    - Each post will display a like count.
-
-7. **Production Readme (0.5 days)**
+8. **Production Readme (0.5 days)**
    - Create a comprehensive readme document for the production version of the application.
